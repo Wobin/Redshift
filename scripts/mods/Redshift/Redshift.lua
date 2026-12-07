@@ -2,7 +2,7 @@
 	Name: Redshift
 	Author: Wobin
 	URL: https://www.github.com/Wobin/Redshift
-	Date: 27/09/2026
+	Date: 10/12/2026
 ]]--
 
 local mod = get_mod("Redshift")
@@ -13,14 +13,14 @@ local wave = mod:io_dofile("Redshift/scripts/mods/Redshift/modules/wave")
 local asset_redirect = mod:io_dofile("Redshift/scripts/mods/Redshift/asset_redirect")
 local REDIRECT_CONTRACT = "polychromatic_jet/live_hsv"
 local REDIRECTS = {
-	{ stock = "data/00/0028686adad0c743", file = "payload/0028686adad0c743.livehsv", sha256 = "9718ee668c306c2a0ecad99fa4a7f904af6ee52b478cec288532e02f0c4a2840" },
-	{ stock = "0f9a5678bd0a3560", file = "payload/0f9a5678bd0a3560.pyro", sha256 = "f1906429db4cc8409bb06c64bf2260fd25ac80d82a1fc7b5844a45a16380f3b6" },
-	{ stock = "76a1b3d86421bc64", file = "payload/76a1b3d86421bc64.pyro", sha256 = "3758f36171fac9c343b4414e3c949ccee038d83ef79c8a70ba9dd68266e5ac80" },
-	{ stock = "data/94/943d1b280637fc01", file = "payload/943d1b280637fc01.livehsv", sha256 = "46b846d2261aa4dd0b68cb6c3de9ca5d57a8c7f6fb011d3eee740559bce08fcc" },
-	{ stock = "5e2f514ce9a3a638", file = "payload/5e2f514ce9a3a638.pyro", sha256 = "b863b16890913d01c8426240978210c430bc3e7c09dc9ee8b4e911e1558121d0" },
-	{ stock = "4cc74ef319030258", file = "payload/4cc74ef319030258.pyro", sha256 = "0c3715740bc3c3c00213bf37ad155fd79d675222db34e1aa35519c9119d7368c" },
-	{ stock = "cadc4aad69c172b6", file = "payload/cadc4aad69c172b6.pyro", sha256 = "2ff8f632ee2e3dafeb584e627335d6039093ce4d309fce08f22cb87c0e31d340" },
-	{ stock = "4a5ab95b41bb65a4", file = "payload/4a5ab95b41bb65a4.pyro", sha256 = "88760b6da1d1dc31ad76a3ddf9fdc7184647f8c7c602be03ba761fdfbe9a89ff" },
+	{ stock = "data/00/0028686adad0c743", file = "payload/0028686adad0c743.livehsv", sha256 = "f644c5b56e676192a904330c7a0fb5a2bd11ecc78634aef8d081e391454c5c29" },
+	{ stock = "0f9a5678bd0a3560", file = "payload/0f9a5678bd0a3560.pyro", sha256 = "67689179e2acdff98f98d14f95a432e5cf13dd37bc050dc0c800eedbbd76f2ee" },
+	{ stock = "76a1b3d86421bc64", file = "payload/76a1b3d86421bc64.pyro", sha256 = "439712978b30048125c10f68b8a9b76330faa63f47581f2aff825057b698e638" },
+	{ stock = "data/94/943d1b280637fc01", file = "payload/943d1b280637fc01.livehsv", sha256 = "22a116c5a0ee0c13c45438b1cdc289dc1a9fec920369f1fae18f954e87fd8e5c" },
+	{ stock = "5e2f514ce9a3a638", file = "payload/5e2f514ce9a3a638.pyro", sha256 = "b26533637ab3bebf2fc47c6ddca1da8ae065c32e3add7c5636fadd91d9393802" },
+	{ stock = "4cc74ef319030258", file = "payload/4cc74ef319030258.pyro", sha256 = "65ebdb0cd44939f3c9a7fbd273e647a96fb6bfeffc5c9e42b83f9a2c1024e0ae" },
+	{ stock = "cadc4aad69c172b6", file = "payload/cadc4aad69c172b6.pyro", sha256 = "80e10f44144ff9852e568506d29b2149725ca2dc2dea647eb6c055139beb32a7" },
+	{ stock = "4a5ab95b41bb65a4", file = "payload/4a5ab95b41bb65a4.pyro", sha256 = "4a630da5848611129b9e65d02738340658ebd09574e147e91baeceff05c1459e" },
 }
 local _redirect_handles = {}
 local _redirect_reported = {}
